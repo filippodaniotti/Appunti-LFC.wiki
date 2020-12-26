@@ -6,4 +6,4 @@ In questa pagina annotiamo e correggiamo tutte le imprecisioni che abbiamo trova
 ***
 
 ## Appendice A
-* __Pagina 293__: la figura A.6 è sbagliata, lo stato T_3 dovrebbe avere un self loop etichettato _a_:![es4-b-edit](https://i.imgur.com/EOACF3ll.png)
+* __Pagina 293__: la figura A.6 è sbagliata, lo stato T_3 dovrebbe avere un self loop etichettato _a_:![es4-b-edit](https://i.imgur.com/EOACF3lm.png)
