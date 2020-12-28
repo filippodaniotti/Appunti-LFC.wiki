@@ -12,6 +12,8 @@ In questa pagina annotiamo e correggiamo tutte le imprecisioni che abbiamo trova
 
 ## Capitolo 9
 * __Pagina 196__: nel paragrafo "Stato 4" il secondo item dello stato finale è R -> .L, non R -> .R ![p196-edit](https://i.imgur.com/UV7udj5m.png)
+* __Pagina 197__: la riduzione ovviamente è R -> L, coerentemente al kernel dello stato ![p197-edit](https://i.imgur.com/gCdZF4Ul.png)
+***
 
 ## Appendice A
 * __Pagina 293__: la figura A.6 è sbagliata, lo stato T_3 dovrebbe avere un self loop etichettato _a_:![es4-b-edit](https://i.imgur.com/EOACF3lm.png)
