@@ -11,7 +11,7 @@ In questa pagina annotiamo e correggiamo tutte le imprecisioni che abbiamo trova
 ***
 
 ## Capitolo 9
-* __Pagina 196__: nel paragrafo "Stato 4" il secondo item dello stato finale è R -> .L, non R -> .R ![p196-edit](https://i.imgur.com/UV7udj5m.png)
+* __Pagina 196__: nel paragrafo "Stato 4" il secondo item dello stato finale è R -> .L, non R -> .R ![p196-edit](https://i.imgur.com/gCdZF4Ul.png)
 * __Pagina 197__: la riduzione ovviamente è R -> L, coerentemente al kernel dello stato ![p197-edit](https://i.imgur.com/gCdZF4Ul.png)
 ***
 
