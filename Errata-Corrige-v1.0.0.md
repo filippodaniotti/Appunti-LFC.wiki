@@ -7,10 +7,9 @@ In questa pagina annotiamo e correggiamo tutte le imprecisioni che abbiamo trova
 * [Appendice A](#appendice-A)
 ***
 ## Capitolo 3
-* __Pagina 38__: quello in figura *NON È* un albero di derivazione, e l'impostazione della spiegazione è sbagliata; dal momento che vogliamo dimostrare che è possibile ottenere una medesima parola (_abac_) con due derivazione canonica, dobbiamo tracciare un albero di derivazione per ciascuna derivazione, come mostrato qui in figura:
+* __Pagina 38__: quello in figura *NON È* un albero di derivazione, e l'impostazione della spiegazione è sbagliata; dal momento che vogliamo dimostrare che è possibile ottenere una medesima parola (_abac_) con due derivazione canonica, dobbiamo tracciare un albero di derivazione per ciascuna derivazione, come mostrato qui in figura:![p38](https://i.imgur.com/xYzqCUv.png)
 
 * __Pagina 40__: al pari di prima, nemmeno questo è un albero di derivazione; tuttavia, quell'albero rappresenta delle diverse derivazioni possibili a partire da _S_, e in realtà a noi basta trovare una sola parola derivabile dal linguaggio, quindi la figura tutto sommato è utile, anche se naturalmente potrebbe essere sostituita da degli step di derivazione scritti in maniera più tradizionale:
-![p38](https://i.imgur.com/xYzqCUv.png)
 
 S => aBS => aS => abA => aBa => aa
 
