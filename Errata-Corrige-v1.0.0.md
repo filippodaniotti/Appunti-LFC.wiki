@@ -23,7 +23,7 @@ perché non tracciamo un albero di derivazione vero e proprio? ehm, diciamo che 
 ## Capitolo 9
 * __Pagina 196__: nel paragrafo "Stato 4" il secondo item dello stato finale è R -> .L, non R -> .R ![p196-edit](https://i.imgur.com/UV7udj5l.png)
 * __Pagina 197__: la riduzione ovviamente è R -> L, coerentemente al kernel dello stato ![p197-edit](https://i.imgur.com/gCdZF4Ul.png)
-* __Pagine 212-218__: questi due esercizi sono il primo confusionario, e il secondo sbaglioto, per cui raccomandiamo di _non leggerli_; una soluzione corretta del secondo esercizio può essere trovatra [qui](https://github.com/filippodaniotti/Appunti-LFC/wiki/Esercizio-9.3.4,-questa-volta-anche-corretto)
+* __Pagine 212-218__: questi due esercizi sono il primo confusionario, e il secondo sbaglioto, per cui raccomandiamo di _non leggerli_; una soluzione corretta del secondo esercizio può essere trovata [qui](https://github.com/filippodaniotti/Appunti-LFC/wiki/Esercizio-9.3.4,-questa-volta-anche-corretto)
 ***
 
 ## Appendice A
