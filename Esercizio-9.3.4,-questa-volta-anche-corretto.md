@@ -1,4 +1,4 @@
-Proviamo a ricavare l'automa simbolico per questa grammatica, magari anche senza fare errori :
+Proviamo a ricavare l'automa simbolico per questa grammatica, magari anche senza fare errori:
 * S -> aSb | ab
 
 ## Stato 0
@@ -20,9 +20,11 @@ Le transizioni che troviamo sono:
 * tau(0, a)
 
 ## Stato 1
-Il kernel [S' -> S, x_1] è nuovo, per cui creiamo un nuovo stato da tau(0, S).
+Da tau(0, S) che deriva da [S' -> .S, x_0] abbiamo un kernel non ancora visitato:
 
-Questo stato contiene l'accepting item.
+* [S' -> S., x_1]
+
+Per cui creiamo un nuovo stato; in particolare, questo stato contiene l'accepting item.
 
 Il sistema di equazioni è
 
@@ -32,11 +34,13 @@ Il sistema di equazioni è
 x_1 = x_0 perché il ∆ set viene aggiornato _SOLO_ durante il calcolo della chiusura o quando una transizione mi porta in uno stato già incontrato.
 
 ## Stato 2
-Il kernel è nuovo, per cui creiamo un nuovo stato da tau(0, a).
+Da tau(0, a) che viene da ([S -> .aSb, x_0], [S -> .ab, x_0]) abbiamo un kernel non ancora visitato:
 
 Il kernel:
 * [S -> a.Sb, x_2]
 * [S -> a.b, x_3]
+
+Per cui creiamo un nuovo stato.
 
 Aggiorniamo il sistema:
 
@@ -47,7 +51,7 @@ Aggiorniamo il sistema:
 
 Adesso dobbiamo calcolare la chiusura per il primo item del kernel e dobbiamo fare attenzione: è durante la chiusura che eventualmente aggiorniamo il lookahead set, e in questo caso dobbiamo farlo.
 
-![img1](https://imgur.com/TkzTEAW)
+![img1](https://i.imgur.com/TkzTEAW.png)
 
 Alla fine, lo stato è fatto così:
 * [S -> a.Sb, x_2]
@@ -61,7 +65,11 @@ Abbiamo trovato queste transizioni:
 * tau(2, b)
 
 ## Stato 3 
-Il kernel [S -> a.Sb, x_4] è nuovo, per cui creiamo un nuovo stato da tau(2, S).
+Da tau(2, S) che viene da [S -> a.Sb, x_2] abbiamo un kernel non ancora visitato:
+
+* [S -> a.Sb, x_4]
+
+Per cui creiamo un nuovo stato; non calcoliamo nessuna chiusura e troviamo una transizione tau(3, 6).
 
 Aggiorniamo il sistema:
 * x_0 = {$}
@@ -70,12 +78,10 @@ Aggiorniamo il sistema:
 * x_3 = x_0
 * x_4 = x_2
 
-Non calcoliamo nessuna chiusura, troviamo una transizione tau(3, 6)
-
 ## Aggiornamento lookahead set stato 2
 Da tau(2,a) avremmo un kernel con questa forma:
-* [S -> .aSb, x_5], x_5 = {b}
-* [S -> .ab, x_6], x_6 = {b}
+* [S -> a.Sb, x_5], x_5 = {b}
+* [S -> a.b, x_6], x_6 = {b}
 
 Ma la componente LR(0) (cioè il primo elemento della coppia) del kernel _è uguale a quella delo stato 2_ che abbiamo già incontrato, quindi la procedura ci dice di _non creare un nuovo stato_ ma aggiornare i ∆ set dello stato 2.
 
@@ -120,6 +126,6 @@ Aggiorniamo il sistema:
 ## Risoluzione lookahead set
 Adesso che abbiamo terminato l'analisi di tutte le possibili transizioni possiamo risolvere il sistema dei ∆ set effettivi.
 
-![img2](https://imgur.com/E1WcUUC)
+![img2](https://i.imgur.com/E1WcUUC.png)
 
 A questo punto sarà sufficiente sostituire i ∆ set ai simboli x_i per vedere gli stati che compongono l'automa merged nella loro forma effettiva.
