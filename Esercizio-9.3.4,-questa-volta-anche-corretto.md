@@ -67,9 +67,9 @@ Abbiamo trovato queste transizioni:
 ## Stato 3 
 Da tau(2, S) che viene da [S -> a.Sb, x_2] abbiamo un kernel non ancora visitato:
 
-* [S -> a.Sb, x_4]
+* [S -> aS.b, x_4]
 
-Per cui creiamo un nuovo stato; non calcoliamo nessuna chiusura e troviamo una transizione tau(3, 6).
+Per cui creiamo un nuovo stato; non calcoliamo nessuna chiusura e troviamo una transizione tau(3, b).
 
 Aggiorniamo il sistema:
 * x_0 = {$}
