@@ -83,7 +83,7 @@ Da tau(2,a) avremmo un kernel con questa forma:
 * [S -> a.Sb, x_5], x_5 = {b}
 * [S -> a.b, x_6], x_6 = {b}
 
-Ma la componente LR(0) (cioè il primo elemento della coppia) del kernel _è uguale a quella delo stato 2_ che abbiamo già incontrato, quindi la procedura ci dice di _non creare un nuovo stato_ ma aggiornare i ∆ set dello stato 2.
+Ma la componente LR(0) (cioè il primo elemento della coppia) del kernel _è uguale a quella dello stato 2_ che abbiamo già incontrato, quindi la procedura ci dice di _non creare un nuovo stato_ ma aggiornare i ∆ set dello stato 2.
 
 Il sistema è quindi:
 * x_0 = {$}
